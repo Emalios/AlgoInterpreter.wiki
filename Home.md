@@ -1,1 +1,1 @@
-Welcome to the AlgoInterpreter wiki!
+Vous pouvez trouver une description à propos de la syntaxe du langage en cliquant [ici](https://github.com/Emalios/AlgoInterpreter/wiki/Syntaxe).
