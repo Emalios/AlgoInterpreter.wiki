@@ -35,6 +35,10 @@ Nous reviendrons parler des fonctions plus en détail plus loin.
 
 `vrai, faux, 1 != 2...`
 
+* ### Expressions littérales
+
+`"Hello world !"`
+
 # Opérateurs
 
 * Addition `+`
