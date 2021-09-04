@@ -110,7 +110,7 @@ fsi
 
 * ## pour ... de ... a ... faire
 
-La boucle pour se déclare ainsi
+La boucle 'pour' se déclare ainsi
 
 ```
 pour <identifieur> de <entier> a <entier> faire
@@ -125,7 +125,7 @@ fpour
 
 * ## tantque ... faire
 
-La boucle tantque se déclare comme ci-dessous
+La boucle 'tantque' se déclare comme ci-dessous
 ```
 tantque <expression booléenne> faire
     <...>
